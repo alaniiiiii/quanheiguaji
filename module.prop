@@ -1,0 +1,6 @@
+id=ScreenKeepAlive
+name=息屏保速
+version=1.6
+versionCode=7
+author=custom
+description=v1.6 插电+AP运行时，电源键息屏->直接写背光节点为0(绕开系统最低亮度4/4095)，物理屏幕纯黑且硬件vsync持续，虚拟屏游戏满速(CL1 11.9s vs 真息屏13.8s)。修复v1.5反复唤醒(补stay_on=3)。ADB投屏/AP截图画面正常。拔电或AP退出自动恢复亮度。disable文件可停用。

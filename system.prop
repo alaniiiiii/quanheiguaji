@@ -1,0 +1,4 @@
+# v1.5 显式回退 v1.4 的无效显示层改动（这些是系统默认值）
+debug.sf.enable_hwc_vds=0
+ro.surface_flinger.support_kernel_idle_timer=false
+ro.surface_flinger.set_idle_timer_ms=0
